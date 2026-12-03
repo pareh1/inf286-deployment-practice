@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 2rem;
+    background: #f5f5f5;
+    color: #222;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid #114fbd;
+    outline-offset: 3px;
+}
